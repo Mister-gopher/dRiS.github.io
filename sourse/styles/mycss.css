@@ -1,0 +1,87 @@
+@import url(https://fonts.googleapis.com/css?family=Michroma&display=swap);
+
+body{
+    font-family: Michroma, serif;
+    background-color: rgba(45, 71, 90, 0.937);
+}
+.btn-outline-primary{
+    background: linear-gradient(93deg, #0008e6 0%, #4b4747 100%);
+}
+p{
+    color: rgb(225, 235, 232);
+}
+.nav-link{
+    color: rgb(243, 248, 246);
+}
+.navbar-nav .nav-link.active{
+    color: rgb(147, 199, 182);
+}
+.navbar-brand>img{
+    width: 40px;;
+}
+.navbar-toggler{
+    background-color: rgb(174, 181, 186);
+}
+.card>a>img{
+    width: 300px;
+}
+.sidebar{
+    color: rgb(0, 250, 175);
+    background: linear-gradient(270deg, #0008e6 0%, #433e3e 100%);
+}
+.card {
+     background: linear-gradient(270deg, #0008e6 0%, #433e3e 100%);
+    color:rgb(235, 246, 242);
+}
+.card a{
+    text-decoration: none;
+    color: rgb(233, 239, 237);
+}
+.card>img{
+    width: 100%;
+}
+.clide-text{
+    color: rgb(229, 239, 236);
+}
+
+.slide-text{
+    color: rgb(240, 244, 242);
+    margin: auto auto;
+}
+.footer{
+    color: rgb(241, 246, 245);
+     background: linear-gradient(0deg, #0008e6 0%, #433e3e 100%);
+}
+.media-links{
+     background: linear-gradient(0deg, #0008e6 0%, #433e3e 100%);
+}
+.call-anim{
+    animation: myAnim 3s ease 0s 1000000 normal forwards;
+}
+@keyframes myAnim {
+	0%,
+	100% {
+		transform: translateX(0%);
+		transform-origin: 50% 50%;
+	}
+
+	15% {
+		transform: translateX(-30px) rotate(-6deg);
+	}
+
+	30% {
+		transform: translateX(15px) rotate(6deg);
+	}
+
+	45% {
+		transform: translateX(-15px) rotate(-3.6deg);
+	}
+
+	60% {
+		transform: translateX(9px) rotate(2.4deg);
+	}
+
+	75% {
+		transform: translateX(-6px) rotate(-1.2deg);
+	}
+}

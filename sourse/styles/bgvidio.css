@@ -1,0 +1,23 @@
+
+.ifon{
+    width: 30rem;
+}
+.zaglav-17max{
+    color: rgb(241, 21, 223);
+}
+.hideinfo-17max{
+    display: none;
+}
+.btn-outline-primary:hover .hideinfo-17max{
+   display: inline;
+}
+.info-17max{
+    display: none;
+}
+.contactpoch{
+    display: flex;
+    font-size: 4rem;
+}
+.contactpoch>a{
+    text-decoration: none;
+}
